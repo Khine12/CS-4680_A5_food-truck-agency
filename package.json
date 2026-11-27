@@ -1,0 +1,13 @@
+{
+  "name": "fresh-wheels-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "screenshot": "node scripts/screenshot.mjs",
+    "screenshot:baseline": "node scripts/screenshot.mjs baseline/output/index.html baseline/output/screenshots",
+    "contrast": "python3 scripts/contrast.py --brand output/brand/brand.json"
+  },
+  "devDependencies": {
+    "playwright": "^1.47.0"
+  }
+}
