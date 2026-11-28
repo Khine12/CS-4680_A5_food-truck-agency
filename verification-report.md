@@ -16,9 +16,9 @@ Phases run: **1 (static) ✅ done · 2 (tools) ❌ failed · 3 (live Herdr smoke
 > | R6 | PASS | All 9 task files `status: done`; deliverables in `output/` |
 > | R7 | PASS | Dispatch via `herdr agent prompt`; handoff only through files (`status.md` log) |
 > | R8 | PASS | `roles/critic.md`, `output/reviews/round-1.md`, `round-2.md` |
-> | R9 | PASS | Round 1 NEEDS_REVISION, 9 issues → `*-r1.md` revision tasks → round 2 verified all 9 fixed |
-> | R10 | PASS | `baseline/output/*`, `baseline/run-stats.md` |
-> | R11 | PASS | `comparison.md` scorecard, objective checks, better/worse, conclusion |
+> | R9 | PASS | Round 1 NEEDS_REVISION, 9 issues → `*-r1.md` revision tasks → round 2 verified all 9 fixed. Final verdict stayed NEEDS_REVISION (R2-01, R2-02 open) |
+> | R10 | PASS | `baseline/output/*`, `baseline/run-stats.md`. Limitation: baseline used Sonnet 4.6, team used Opus 5.5 + GPT-5.6-Luna |
+> | R11 | PASS | `comparison.md` scorecard, objective checks, better/worse, conclusion. Scores are Claude's judgment, not independent |
 > | R12 | NOT YET | The repo is pushed; the demo video still has to be recorded, edited, linked in the README, and submitted |
 >
 > The Phase 3 smoke test passed (Codex agent wrote `tasks/99-smoke.md` = `status: done`, then it was cleaned up). It found one issue: a Codex hook-review dialog that Herdr reports as idle, which silently ate the first prompt. That is fixed by trusting the hook once, and `launch-herdr.sh` now detects that dialog.
