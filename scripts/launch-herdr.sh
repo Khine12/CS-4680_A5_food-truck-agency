@@ -45,6 +45,16 @@ herdr agent start menu       --kind codex  --pane "$P_MENU"     -- "${CODEX_ARGS
 herdr agent start webdev     --kind codex  --pane "$P_WEB"      -- "${CODEX_ARGS[@]}"
 herdr agent start critic     --kind claude --pane "$P_CRITIC"   -- "${CLAUDE_ARGS[@]}"
 
+# Codex shows a "hook needs review" dialog until herdr's status hook is trusted once.
+# Herdr reports that screen as idle, so the first task prompt would be silently lost.
+sleep 3
+for a in researcher menu webdev; do
+  if herdr agent read "$a" --source visible --lines 60 | grep -qi "needs review"; then
+    echo "!! Codex agent '$a' is showing a hook-review dialog."
+    read -r -p "   Click its pane, choose to trust the herdr hook, then press Enter here... " _
+  fi
+done
+
 herdr agent list
 
 cat <<'EOF'
