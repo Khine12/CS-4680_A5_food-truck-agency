@@ -9,7 +9,7 @@ sending work back until it's good.
 
 🌐 **Live website (agency team):** <https://khine12.github.io/CS-4680_A5_food-truck-agency/output/site/>  
 🧪 **Live website (single-prompt baseline):** <https://khine12.github.io/CS-4680_A5_food-truck-agency/baseline/output/>  
-🎬 **Demo video:** _link coming soon_ · 📊 **Results:** [comparison.md](comparison.md)
+🎬 **Demo video:** <https://youtu.be/LnF6KtQoTGI> · 📊 **Results:** [comparison.md](comparison.md)
 
 _Mango Tango and Rosa are fictional, made for a class project. The catering form does not send anything._
 
