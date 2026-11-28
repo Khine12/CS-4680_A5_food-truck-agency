@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mango Tango serves sunny mango-forward street food, snacks, bowls, and sweets around Pomona.">
+  <title>Mango Tango · Every bite does the tango.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Shrikhand&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-primary: #FFB000;
+      --color-secondary: #D12A63;
+      --color-accent: #3FB352;
+      --color-background: #FFF3DC;
+      --color-surface: #FFFDF7;
+      --color-text: #3A1240;
+      --color-text-muted: #6B4A6E;
+      --font-display: 'Shrikhand', 'Cooper Black', 'Arial Rounded MT Bold', Georgia, serif;
+      --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --radius-sm: 8px;
+      --radius-lg: 24px;
+      --radius-pill: 999px;
+      --shadow: 4px 4px 0 var(--color-text);
+      --content: 1100px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--color-background); color: var(--color-text); font: 16px/1.6 var(--font-body); overflow-x: hidden; }
+    a { color: inherit; }
+    img, svg { max-width: 100%; display: block; }
+    button, input, textarea { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 4px; }
+    .wrap { width: min(calc(100% - 32px), var(--content)); margin-inline: auto; }
+    .eyebrow { margin: 0 0 8px; color: var(--color-secondary); font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+    h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 400; line-height: 1.05; }
+    h1 { font-size: clamp(3.3rem, 13vw, 7.2rem); letter-spacing: -.03em; }
+    h2 { font-size: clamp(2.2rem, 7vw, 4.5rem); }
+    h3 { font-size: clamp(1.35rem, 3vw, 1.8rem); }
+    p { margin: 0 0 16px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 18px; border: 2px solid var(--color-text); border-radius: var(--radius-pill); box-shadow: 3px 3px 0 var(--color-text); font-weight: 600; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
+    .button:hover { transform: translate(-2px, -2px) rotate(-1deg); box-shadow: 5px 5px 0 var(--color-text); }
+    .button:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 var(--color-text); }
+    .button--gold { background: var(--color-primary); }
+    .button--pink { background: var(--color-secondary); color: var(--color-surface); }
+    .button--plain { background: transparent; box-shadow: none; }
+    .topbar { position: relative; z-index: 2; padding: 18px 0; }
+    .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .mini-mark { width: 48px; height: 48px; }
+    nav { display: flex; gap: clamp(10px, 3vw, 28px); font-size: .9rem; font-weight: 600; }
+    nav a { text-decoration: none; }
+    nav a:hover { color: var(--color-secondary); }
+    .hero { position: relative; padding: 34px 0 92px; isolation: isolate; overflow: clip; }
+    .hero::before { content: ''; position: absolute; z-index: -1; width: 480px; height: 480px; top: -150px; right: -190px; border: 42px dotted var(--color-primary); border-radius: 50%; opacity: .42; }
+    .hero-grid { display: grid; gap: 35px; align-items: center; }
+    .hero-copy { max-width: 650px; }
+    .hero-copy h1 { text-shadow: 4px 4px 0 var(--color-primary); }
+    .hero-copy .intro { max-width: 560px; margin-top: 22px; font-size: clamp(1.05rem, 2vw, 1.3rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+    .hero-logo { width: min(100%, 440px); margin-inline: auto; filter: drop-shadow(8px 10px 0 var(--color-text)); transform: rotate(3deg); }
+    .burst-note { display: inline-block; margin-top: 22px; padding: 7px 14px; background: var(--color-accent); border: 2px solid var(--color-text); border-radius: var(--radius-pill); font-size: .9rem; font-weight: 600; transform: rotate(-2deg); }
+    .wave { height: 42px; margin-top: -1px; background: var(--color-secondary); clip-path: polygon(0 25%, 8% 46%, 17% 25%, 27% 52%, 37% 24%, 47% 50%, 57% 22%, 67% 49%, 77% 25%, 87% 47%, 100% 20%, 100% 100%, 0 100%); }
+    .section { padding: 80px 0; }
+    .section--pink { background: var(--color-secondary); color: var(--color-surface); }
+    .section--pink .eyebrow { color: var(--color-surface); }
+    .section-head { display: flex; justify-content: space-between; gap: 24px; align-items: end; margin-bottom: 32px; }
+    .section-head p { max-width: 440px; margin: 0; }
+    .signature { display: grid; gap: 28px; align-items: center; }
+    .signature-art { position: relative; min-height: 240px; display: grid; place-items: center; background: var(--color-primary); border: 3px solid var(--color-text); border-radius: 48% 52% 45% 55% / 55% 44% 56% 45%; box-shadow: var(--shadow); overflow: hidden; }
+    .signature-art::before, .signature-art::after { content: ''; position: absolute; border: 3px solid var(--color-text); border-radius: 50%; }
+    .signature-art::before { width: 150px; height: 150px; border-color: var(--color-surface); opacity: .8; }
+    .signature-art::after { width: 280px; height: 280px; border-color: var(--color-secondary); opacity: .75; }
+    .signature-art .mark { position: relative; z-index: 1; width: 150px; transform: rotate(-8deg); }
+    .sticker { position: absolute; z-index: 2; top: 18px; right: 18px; display: grid; place-items: center; width: 76px; height: 76px; padding: 10px; background: var(--color-secondary); border: 2px solid var(--color-text); border-radius: 50%; color: var(--color-surface); font-size: .75rem; font-weight: 600; line-height: 1.1; text-align: center; transform: rotate(12deg); }
+    .signature-copy p { max-width: 540px; }
+    .price { color: var(--color-secondary); font: 2rem var(--font-display); white-space: nowrap; }
+    .section--pink .price { color: var(--color-surface); }
+    .menu-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .tab { padding: 8px 15px; border: 2px solid var(--color-text); border-radius: var(--radius-pill); background: transparent; color: var(--color-text); cursor: pointer; font-weight: 600; }
+    .tab[aria-selected="true"], .tab:hover { background: var(--color-primary); }
+    .menu-panel { padding: 22px; background: var(--color-surface); border: 2px solid var(--color-text); border-radius: var(--radius-lg); box-shadow: var(--shadow); }
+    .menu-panel h3 { margin-bottom: 4px; }
+    .menu-blurb { color: var(--color-text-muted); margin-bottom: 20px; }
+    .menu-list { display: grid; gap: 0; }
+    .menu-item { display: grid; grid-template-columns: 1fr auto; gap: 7px 16px; padding: 20px 0; border-top: 1px dashed var(--color-text-muted); }
+    .menu-item:first-child { border-top: 0; }
+    .menu-item h3 { font-family: var(--font-body); font-size: 1.1rem; font-weight: 600; }
+    .menu-item p { grid-column: 1 / -1; margin: 0; color: var(--color-text-muted); font-size: .95rem; line-height: 1.5; }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+    .tag { padding: 2px 8px; border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-text); font-size: .72rem; font-weight: 600; }
+    .tag--spicy { background: var(--color-secondary); color: var(--color-surface); }
+    .section--pink .tag--spicy { background: var(--color-text); color: var(--color-surface); }
+    .legend { margin-top: 22px; color: var(--color-text-muted); font-size: .83rem; }
+    .combo-row { display: grid; gap: 12px; margin-top: 24px; }
+    .combo { padding: 18px; background: var(--color-primary); border: 2px solid var(--color-text); border-radius: var(--radius-sm); box-shadow: 3px 3px 0 var(--color-text); }
+    .combo strong { display: flex; justify-content: space-between; gap: 10px; font-family: var(--font-display); font-weight: 400; }
+    .schedule-grid { display: grid; gap: 12px; }
+    .day-card { display: grid; grid-template-columns: 72px 1fr auto; gap: 14px; align-items: center; padding: 18px; background: var(--color-surface); color: var(--color-text); border: 2px solid var(--color-text); border-radius: var(--radius-sm); }
+    .day-card.today { background: var(--color-primary); box-shadow: var(--shadow); transform: rotate(-.5deg); }
+    .day-card.today::after { content: 'today'; padding: 3px 8px; border-radius: var(--radius-pill); background: var(--color-accent); font-size: .72rem; font-weight: 600; }
+    .day { font-family: var(--font-display); font-size: 1.4rem; }
+    .place { font-weight: 600; }
+    .hours { color: var(--color-text-muted); font-size: .9rem; }
+    .about-grid, .catering-grid { display: grid; gap: 30px; align-items: center; }
+    .about-copy { font-size: clamp(1.1rem, 2.5vw, 1.4rem); }
+    .about-card { padding: 26px; background: var(--color-primary); border: 2px solid var(--color-text); border-radius: 60% 40% 55% 45% / 45% 55% 45% 55%; box-shadow: var(--shadow); transform: rotate(2deg); }
+    .about-card .mini-mark { width: 96px; margin: 0 auto 12px; }
+    .form-card { padding: 24px; background: var(--color-surface); color: var(--color-text); border: 2px solid var(--color-text); border-radius: var(--radius-lg); box-shadow: var(--shadow); }
+    .form-grid { display: grid; gap: 16px; }
+    label { display: grid; gap: 5px; font-weight: 600; }
+    input, textarea { width: 100%; padding: 11px 13px; border: 2px solid var(--color-text-muted); border-radius: var(--radius-sm); background: var(--color-background); color: var(--color-text); }
+    textarea { min-height: 116px; resize: vertical; }
+    .confirmation { margin-top: 16px; padding: 12px; border-radius: var(--radius-sm); background: var(--color-accent); font-weight: 600; }
+    footer { padding: 32px 0; background: var(--color-text); color: var(--color-surface); }
+    .footer-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .footer-mark { width: 58px; }
+    .footer-row a { color: var(--color-primary); font-weight: 600; }
+    .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.is-visible { opacity: 1; transform: none; }
+    @media (min-width: 680px) {
+      .hero-grid, .signature, .about-grid, .catering-grid { grid-template-columns: 1.05fr .95fr; }
+      .signature-copy { order: -1; }
+      .combo-row { grid-template-columns: repeat(2, 1fr); }
+      .form-grid { grid-template-columns: repeat(2, 1fr); }
+      .form-grid .full { grid-column: 1 / -1; }
+    }
+    @media (min-width: 900px) {
+      .hero { padding-top: 70px; }
+      .section { padding: 108px 0; }
+      .schedule-grid { grid-template-columns: repeat(6, 1fr); align-items: stretch; }
+      .day-card { display: flex; flex-direction: column; align-items: flex-start; min-height: 190px; }
+      .day-card.today::after { margin-top: auto; }
+    }
+    @media (min-width: 680px) and (max-width: 1099px) {
+      .schedule-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 480px) {
+      nav a:nth-child(n+2) { display: none; }
+      .hero-logo { max-width: 320px; }
+      .day-card { grid-template-columns: 60px 1fr; }
+      .day-card::after { grid-column: 2; grid-row: 1; justify-self: end; }
+      .day-card.today::after { margin: 0; }
+      .footer-row { align-items: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a href="#top" aria-label="Mango Tango home">
+        <svg class="mini-mark" viewBox="0 0 512 512" role="img" aria-labelledby="top-mark-title"><title id="top-mark-title">Mango Tango mark — a mango on a sunburst</title><defs><clipPath id="top-mark-clip"><rect width="512" height="512" rx="112"/></clipPath></defs><g clip-path="url(#top-mark-clip)"><rect width="512" height="512" fill="var(--color-secondary)"/><path d="M256 256L190.3 -158.8L321.7 -158.8ZM256 256L406.5 -136.1L520.3 -70.4ZM256 256L582.4 -8.3L648.1 105.5ZM256 256L670.8 190.3L670.8 321.7ZM256 256L648.1 406.5L582.4 520.3ZM256 256L520.3 582.4L406.5 648.1ZM256 256L321.7 670.8L190.3 670.8ZM256 256L105.5 648.1L-8.3 582.4ZM256 256L-70.4 520.3L-136.1 406.5ZM256 256L-158.8 321.7L-158.8 190.3ZM256 256L-136.1 105.5L-70.4 -8.3ZM256 256L-8.3 -70.4L105.5 -136.1Z" fill="var(--color-primary)"/></g><circle cx="256" cy="256" r="176" fill="var(--color-background)" stroke="var(--color-text)" stroke-width="16"/><g transform="rotate(-18 256 266)"><path d="M236 146C318 132 382 196 376 282C370 366 300 408 238 398C196 391 176 362 178 334C180 306 156 296 148 262C138 212 176 156 236 146Z" fill="var(--color-primary)" stroke="var(--color-text)" stroke-width="16" stroke-linejoin="round"/><ellipse cx="318" cy="222" rx="30" ry="44" transform="rotate(-30 318 222)" fill="var(--color-secondary)"/><path d="M190 226C180 252 182 282 196 304" fill="none" stroke="var(--color-background)" stroke-width="18" stroke-linecap="round"/><path d="M240 148C252 106 300 80 340 84C332 128 290 154 240 148Z" fill="var(--color-accent)" stroke="var(--color-text)" stroke-width="14" stroke-linejoin="round"/></g></svg>
+      </a>
+      <nav aria-label="Primary navigation"><a href="#menu">Menu</a><a href="#schedule">Schedule</a><a href="#catering">Catering</a></nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Pomona's mango-forward food truck</p>
+          <h1 id="hero-title">Every bite does the tango.</h1>
+          <p class="intro">Fast, colorful mango-forward street food for campus sprints, market strolls, and your whole weekend crew.</p>
+          <div class="actions"><a class="button button--gold" href="#menu">See the menu</a><a class="button button--pink" href="#schedule">Find the truck</a></div>
+          <span class="burst-note">Sweet first. Chili-lime second. Smiling always.</span>
+        </div>
+        <svg class="hero-logo reveal" viewBox="0 0 720 260" role="img" aria-labelledby="hero-logo-title"><title id="hero-logo-title">Mango Tango</title><defs><clipPath id="hero-badge"><rect x="10" y="10" width="240" height="240" rx="56"/></clipPath></defs><g clip-path="url(#hero-badge)"><rect x="10" y="10" width="240" height="240" fill="var(--color-secondary)"/><path d="M130 130L95.6 -87.3L164.4 -87.3ZM130 130L208.8 -75.4L268.5 -41.0ZM130 130L301.0 -8.5L335.4 51.2ZM130 130L347.3 95.6L347.3 164.4ZM130 130L335.4 208.8L301.0 268.5ZM130 130L268.5 301.0L208.8 335.4ZM130 130L164.4 347.3L95.6 347.3ZM130 130L51.2 335.4L-8.5 301.0ZM130 130L-41.0 268.5L-75.4 208.8ZM130 130L-87.3 164.4L-87.3 95.6ZM130 130L-75.4 51.2L-41.0 -8.5ZM130 130L-8.5 -41.0L51.2 -75.4Z" fill="var(--color-primary)"/></g><rect x="10" y="10" width="240" height="240" rx="56" fill="none" stroke="var(--color-text)" stroke-width="8"/><circle cx="130" cy="130" r="84" fill="var(--color-background)" stroke="var(--color-text)" stroke-width="8"/><g transform="translate(130 130) scale(.47) translate(-256 -266)"><g transform="rotate(-18 256 266)"><path d="M236 146C318 132 382 196 376 282C370 366 300 408 238 398C196 391 176 362 178 334C180 306 156 296 148 262C138 212 176 156 236 146Z" fill="var(--color-primary)" stroke="var(--color-text)" stroke-width="16" stroke-linejoin="round"/><ellipse cx="318" cy="222" rx="30" ry="44" transform="rotate(-30 318 222)" fill="var(--color-secondary)"/><path d="M190 226C180 252 182 282 196 304" fill="none" stroke="var(--color-background)" stroke-width="18" stroke-linecap="round"/><path d="M240 148C252 106 300 80 340 84C332 128 290 154 240 148Z" fill="var(--color-accent)" stroke="var(--color-text)" stroke-width="14" stroke-linejoin="round"/></g></g><g font-family="Shrikhand, 'Cooper Black', 'Arial Rounded MT Bold', Georgia, serif" font-size="104" font-weight="400" letter-spacing="1"><text x="284" y="118" fill="var(--color-primary)">Mango</text><text x="278" y="112" fill="var(--color-text)">Mango</text><text x="284" y="232" fill="var(--color-primary)">Tango</text><text x="278" y="226" fill="var(--color-secondary)">Tango</text></g></svg>
+      </div>
+    </section>
+    <div class="wave" aria-hidden="true"></div>
+
+    <section class="section section--pink" id="signature" aria-labelledby="signature-title">
+      <div class="wrap signature reveal">
+        <div class="signature-art"><span class="sticker">photo-<br>ready!</span><svg class="mark" viewBox="0 0 512 512" role="img" aria-labelledby="signature-mark-title"><title id="signature-mark-title">Mango Tango mark — a mango on a sunburst</title><defs><clipPath id="signature-mark-clip"><rect width="512" height="512" rx="112"/></clipPath></defs><g clip-path="url(#signature-mark-clip)"><rect width="512" height="512" fill="var(--color-secondary)"/><path d="M256 256L190.3 -158.8L321.7 -158.8ZM256 256L406.5 -136.1L520.3 -70.4ZM256 256L582.4 -8.3L648.1 105.5ZM256 256L670.8 190.3L670.8 321.7ZM256 256L648.1 406.5L582.4 520.3ZM256 256L520.3 582.4L406.5 648.1ZM256 256L321.7 670.8L190.3 670.8ZM256 256L105.5 648.1L-8.3 582.4ZM256 256L-70.4 520.3L-136.1 406.5ZM256 256L-158.8 321.7L-158.8 190.3ZM256 256L-136.1 105.5L-70.4 -8.3ZM256 256L-8.3 -70.4L105.5 -136.1Z" fill="var(--color-primary)"/></g><circle cx="256" cy="256" r="176" fill="var(--color-background)" stroke="var(--color-text)" stroke-width="16"/><g transform="rotate(-18 256 266)"><path d="M236 146C318 132 382 196 376 282C370 366 300 408 238 398C196 391 176 362 178 334C180 306 156 296 148 262C138 212 176 156 236 146Z" fill="var(--color-primary)" stroke="var(--color-text)" stroke-width="16" stroke-linejoin="round"/><ellipse cx="318" cy="222" rx="30" ry="44" transform="rotate(-30 318 222)" fill="var(--color-secondary)"/><path d="M190 226C180 252 182 282 196 304" fill="none" stroke="var(--color-background)" stroke-width="18" stroke-linecap="round"/><path d="M240 148C252 106 300 80 340 84C332 128 290 154 240 148Z" fill="var(--color-accent)" stroke="var(--color-text)" stroke-width="14" stroke-linejoin="round"/></g></svg></div>
+        <div class="signature-copy"><p class="eyebrow">The signature stop</p><h2 id="signature-title">Mango Tango Swirl</h2><p>Layered mango, chili-lime chamoy, and vegan mochi make this cup pop in every photo. Sweet, zingy, and built for the first bite to do a little dance.</p><div class="tags"><span class="tag">VG</span><span class="tag">GF</span><span class="tag tag--spicy">spicy</span></div><p class="price">$8.00</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap reveal"><div class="section-head"><div><p class="eyebrow">Pick your rhythm</p><h2 id="menu-title">The menu</h2></div><p>Grab a quick refresher, settle in with a bowl, or save room for a pastry-kitchen sweet.</p></div><div id="menu-tabs" class="menu-tabs" role="tablist" aria-label="Menu categories"></div><div id="menu-panel" class="menu-panel" role="tabpanel"></div><p class="legend">VG = vegan · V = vegetarian · GF = gluten-free · spicy = contains chili; ask for mild.</p><p id="menu-legend" class="legend"></p><div id="combos" class="combo-row"></div></div>
+    </section>
+
+    <section class="section section--pink" id="schedule" aria-labelledby="schedule-title"><div class="wrap reveal"><div class="section-head"><div><p class="eyebrow">Find us by the sunshine</p><h2 id="schedule-title">This week's schedule</h2></div><p>Follow <a href="https://instagram.com/mangotango.truck">@mangotango.truck</a> for Sunday Fairplex event details.</p></div><div class="schedule-grid"><article class="day-card" data-day="2"><span class="day">Tue</span><div><div class="place">Near Cal Poly Pomona</div><div class="hours">11am–8pm</div></div></article><article class="day-card" data-day="3"><span class="day">Wed</span><div><div class="place">Near Cal Poly Pomona</div><div class="hours">11am–8pm</div></div></article><article class="day-card" data-day="4"><span class="day">Thu</span><div><div class="place">Near Cal Poly Pomona</div><div class="hours">11am–8pm</div></div></article><article class="day-card" data-day="5"><span class="day">Fri</span><div><div class="place">Near Cal Poly Pomona</div><div class="hours">11am–8pm</div></div></article><article class="day-card" data-day="6"><span class="day">Sat</span><div><div class="place">Pomona Farmers Market</div><div class="hours">8am–2pm</div></div></article><article class="day-card" data-day="0"><span class="day">Sun</span><div><div class="place">Fairplex events</div><div class="hours">Event hours</div></div></article></div></div></section>
+
+    <section class="section" id="about" aria-labelledby="about-title"><div class="wrap about-grid reveal"><div><p class="eyebrow">Meet Rosa</p><h2 id="about-title">A little sunshine on wheels.</h2><div class="about-copy"><p>Rosa spent years making pastry-kitchen magic, then decided Pomona needed a mango break with a little more bounce.</p><p>This is her first truck: bright fruit, warm bowls, and sweets that make a quick stop feel like the best part of your day.</p></div></div><div class="about-card"><svg class="mini-mark" viewBox="0 0 512 512" role="img" aria-labelledby="about-mark-title"><title id="about-mark-title">Mango Tango mark — a mango on a sunburst</title><defs><clipPath id="about-mark-clip"><rect width="512" height="512" rx="112"/></clipPath></defs><g clip-path="url(#about-mark-clip)"><rect width="512" height="512" fill="var(--color-secondary)"/><path d="M256 256L190.3 -158.8L321.7 -158.8ZM256 256L406.5 -136.1L520.3 -70.4ZM256 256L582.4 -8.3L648.1 105.5ZM256 256L670.8 190.3L670.8 321.7ZM256 256L648.1 406.5L582.4 520.3ZM256 256L520.3 582.4L406.5 648.1ZM256 256L321.7 670.8L190.3 670.8ZM256 256L105.5 648.1L-8.3 582.4ZM256 256L-70.4 520.3L-136.1 406.5ZM256 256L-158.8 321.7L-158.8 190.3ZM256 256L-136.1 105.5L-70.4 -8.3ZM256 256L-8.3 -70.4L105.5 -136.1Z" fill="var(--color-primary)"/></g><circle cx="256" cy="256" r="176" fill="var(--color-background)" stroke="var(--color-text)" stroke-width="16"/><g transform="rotate(-18 256 266)"><path d="M236 146C318 132 382 196 376 282C370 366 300 408 238 398C196 391 176 362 178 334C180 306 156 296 148 262C138 212 176 156 236 146Z" fill="var(--color-primary)" stroke="var(--color-text)" stroke-width="16" stroke-linejoin="round"/><ellipse cx="318" cy="222" rx="30" ry="44" transform="rotate(-30 318 222)" fill="var(--color-secondary)"/><path d="M190 226C180 252 182 282 196 304" fill="none" stroke="var(--color-background)" stroke-width="18" stroke-linecap="round"/><path d="M240 148C252 106 300 80 340 84C332 128 290 154 240 148Z" fill="var(--color-accent)" stroke="var(--color-text)" stroke-width="14" stroke-linejoin="round"/></g></svg><p><strong>Two steps, one mango, zero regrets.</strong></p></div></div></section>
+
+    <section class="section section--pink" id="catering" aria-labelledby="catering-title"><div class="wrap catering-grid reveal"><div><p class="eyebrow">Bring the tango to your crew</p><h2 id="catering-title">Catering that gets the party moving.</h2><p>From campus club hangs to backyard birthdays, Rosa brings colorful cups, filling bowls, and a sweet finish your guests will talk about.</p><p>Tell us what you’re planning and we’ll get back to you with the next steps.</p></div><form id="catering-form" class="form-card"><div class="form-grid"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Date<input type="date" name="date" required></label><label>Guests<input type="number" name="guests" min="1" inputmode="numeric" required></label><label class="full">Tell us about it<textarea name="message" placeholder="Event type, location, and what sounds good..." required></textarea></label><div class="full"><button class="button button--gold" type="submit">Send the inquiry</button></div></div><p id="confirmation" class="confirmation" hidden aria-live="polite">Thanks! Rosa will be in touch soon to plan something sunny.</p></form></div></section>
+  </main>
+  <footer><div class="wrap footer-row"><svg class="footer-mark" viewBox="0 0 512 512" role="img" aria-labelledby="footer-mark-title"><title id="footer-mark-title">Mango Tango mark — a mango on a sunburst</title><defs><clipPath id="footer-mark-clip"><rect width="512" height="512" rx="112"/></clipPath></defs><g clip-path="url(#footer-mark-clip)"><rect width="512" height="512" fill="var(--color-secondary)"/><path d="M256 256L190.3 -158.8L321.7 -158.8ZM256 256L406.5 -136.1L520.3 -70.4ZM256 256L582.4 -8.3L648.1 105.5ZM256 256L670.8 190.3L670.8 321.7ZM256 256L648.1 406.5L582.4 520.3ZM256 256L520.3 582.4L406.5 648.1ZM256 256L321.7 670.8L190.3 670.8ZM256 256L105.5 648.1L-8.3 582.4ZM256 256L-70.4 520.3L-136.1 406.5ZM256 256L-158.8 321.7L-158.8 190.3ZM256 256L-136.1 105.5L-70.4 -8.3ZM256 256L-8.3 -70.4L105.5 -136.1Z" fill="var(--color-primary)"/></g><circle cx="256" cy="256" r="176" fill="var(--color-background)" stroke="var(--color-text)" stroke-width="16"/><g transform="rotate(-18 256 266)"><path d="M236 146C318 132 382 196 376 282C370 366 300 408 238 398C196 391 176 362 178 334C180 306 156 296 148 262C138 212 176 156 236 146Z" fill="var(--color-primary)" stroke="var(--color-text)" stroke-width="16" stroke-linejoin="round"/><ellipse cx="318" cy="222" rx="30" ry="44" transform="rotate(-30 318 222)" fill="var(--color-secondary)"/><path d="M190 226C180 252 182 282 196 304" fill="none" stroke="var(--color-background)" stroke-width="18" stroke-linecap="round"/><path d="M240 148C252 106 300 80 340 84C332 128 290 154 240 148Z" fill="var(--color-accent)" stroke="var(--color-text)" stroke-width="14" stroke-linejoin="round"/></g></svg><div><div>Tue–Fri 11am–8pm · Sat 8am–2pm · Sun Fairplex events</div><a href="https://instagram.com/mangotango.truck">@mangotango.truck</a></div></div></footer>
+  <script type="application/json" id="menu-data">
+{
+  "categories": [
+    {"id":"sips","name":"Sips","blurb":"Sunny mango refreshers for the road, the quad, or the market stroll.","items":[{"id":"mango-agua-fresca","name":"Mango Agua Fresca","price":5.0,"description":"Fresh mango, lime, and chilled water blended into a bright, juicy refresher.","tags":["V","VG","GF"],"signature":false},{"id":"mango-lime-sparkler","name":"Mango Lime Sparkler","price":6.0,"description":"Mango nectar, sharp lime, and bubbly soda over ice with a citrusy snap.","tags":["VG","GF"],"signature":false},{"id":"chamoy-mango-cooler","name":"Chamoy Mango Cooler","price":7.0,"description":"Cold mango juice shaken with chamoy, lime, and a Tajín rim for sweet heat.","tags":["VG","GF","spicy"],"signature":false},{"id":"classic-mangonada","name":"Classic Mangonada","price":7.5,"description":"Frozen mango swirled with chamoy, rimmed in Tajín, and finished with a tamarind straw.","tags":["VG","GF","spicy"],"signature":false}]},
+    {"id":"street-snacks","name":"Street Snacks","blurb":"Color-packed cups with tang, crunch, and just the right kick.","items":[{"id":"chili-lime-fruit-cup","name":"Chili-Lime Fruit Cup","price":6.0,"description":"Mango, pineapple, and cucumber tossed with lime, chili, and a crackly Tajín finish.","tags":["VG","GF","spicy"],"signature":false},{"id":"mango-tango-swirl","name":"Mango Tango Swirl","price":8.0,"description":"Layered mango, chili-lime chamoy, and vegan mochi make this cup pop in every photo.","tags":["VG","GF","spicy"],"signature":true}]},
+    {"id":"bowls","name":"Bowls","blurb":"Fast, filling bowls where sticky-sweet mango meets savory comfort.","items":[{"id":"mango-bbq-chicken-bowl","name":"Mango BBQ Chicken Bowl","price":13.0,"description":"Grilled chicken, mango-tamari BBQ glaze, jasmine rice, cabbage slaw, and fresh mango.","tags":["GF"],"signature":false},{"id":"mango-bbq-tofu-bowl","name":"Mango BBQ Tofu Bowl","price":12.5,"description":"Crisp tofu, mango-tamari BBQ glaze, jasmine rice, cabbage slaw, and scallions.","tags":["VG","GF"],"signature":false},{"id":"chili-mango-chicken-bowl","name":"Chili Mango Chicken Bowl","price":14.0,"description":"Tender chicken, sticky mango-chili glaze, jasmine rice, pickled onions, and crunchy herbs.","tags":["GF","spicy"],"signature":false}]},
+    {"id":"sweet-finish","name":"Sweet Finish","blurb":"Pastry-kitchen treats made for sharing, snapping, and one more bite.","items":[{"id":"mango-sticky-rice","name":"Mango Sticky Rice","price":9.0,"description":"Warm coconut sticky rice, ripe mango, and toasted sesame meet in a creamy-tangy spoonful.","tags":["VG","GF"],"signature":false},{"id":"mango-mochi-trio","name":"Mango Mochi Trio","price":6.5,"description":"Three pillowy rice cakes filled with mango puree and cool coconut cream.","tags":["VG","GF"],"signature":false},{"id":"mango-coconut-parfait","name":"Mango Coconut Parfait","price":8.5,"description":"Mango compote, coconut cream, toasted oats, and lime zest layered in a chilled cup.","tags":["VG"],"signature":false}]}
+  ],
+  "combos": [{"name":"Campus Tango","includes":["mango-agua-fresca","chili-lime-fruit-cup","mango-mochi-trio"],"price":15.0,"savings":2.5},{"name":"Weekend Mango Run","includes":["classic-mangonada","mango-sticky-rice","mango-bbq-chicken-bowl"],"price":27.5,"savings":2.0}],
+  "footnote":"No items contain nuts; Mango Sticky Rice contains sesame. Shared kitchen — ask us about allergens."
+}
+  </script>
+  <script>
+    const data = JSON.parse(document.querySelector('#menu-data').textContent);
+    const tabs = document.querySelector('#menu-tabs');
+    const panel = document.querySelector('#menu-panel');
+    const combos = document.querySelector('#combos');
+    const money = value => `$${value.toFixed(2)}`;
+    const tagMarkup = tags => tags.map(tag => `<span class="tag ${tag === 'spicy' ? 'tag--spicy' : ''}">${tag}</span>`).join('');
+    function renderMenu(categoryId) {
+      const category = data.categories.find(item => item.id === categoryId) || data.categories[0];
+      panel.innerHTML = `<h3>${category.name}</h3><p class="menu-blurb">${category.blurb}</p><div class="menu-list">${category.items.map(item => `<article class="menu-item"><div><h3>${item.name}</h3><div class="tags">${tagMarkup(item.tags)}</div></div><span class="price">${money(item.price)}</span><p>${item.description}</p></article>`).join('')}</div>`;
+      tabs.querySelectorAll('.tab').forEach(tab => tab.setAttribute('aria-selected', tab.dataset.category === category.id ? 'true' : 'false'));
+    }
+    data.categories.forEach((category, index) => {
+      const tab = document.createElement('button');
+      tab.className = 'tab'; tab.type = 'button'; tab.role = 'tab'; tab.dataset.category = category.id; tab.textContent = category.name; tab.setAttribute('aria-selected', index === 0 ? 'true' : 'false');
+      tab.addEventListener('click', () => renderMenu(category.id)); tabs.append(tab);
+    });
+    renderMenu(data.categories[0].id);
+    document.querySelector('#menu-legend').textContent = data.footnote;
+    combos.innerHTML = data.combos.map(combo => `<div class="combo"><strong><span>${combo.name}</span><span>${money(combo.price)}</span></strong><small>Save ${money(combo.savings)} · a ready-made trio for your crew</small></div>`).join('');
+    const today = new Date().getDay();
+    document.querySelectorAll('.day-card').forEach(card => { if (Number(card.dataset.day) === today) { card.classList.add('today'); card.setAttribute('aria-label', `${card.querySelector('.day').textContent}, today`); } });
+    document.querySelector('#catering-form').addEventListener('submit', event => { event.preventDefault(); event.currentTarget.reset(); document.querySelector('#confirmation').hidden = false; });
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); } }), { threshold: .12 });
+    document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+  </script>
+</body>
+</html>

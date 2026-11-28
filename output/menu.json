@@ -1,0 +1,143 @@
+{
+  "categories": [
+    {
+      "id": "sips",
+      "name": "Sips",
+      "blurb": "Sunny mango refreshers for the road, the quad, or the market stroll.",
+      "items": [
+        {
+          "id": "mango-agua-fresca",
+          "name": "Mango Agua Fresca",
+          "price": 5.0,
+          "description": "Fresh mango, lime, and chilled water blended into a bright, juicy refresher.",
+          "tags": ["V", "VG", "GF"],
+          "signature": false
+        },
+        {
+          "id": "mango-lime-sparkler",
+          "name": "Mango Lime Sparkler",
+          "price": 6.0,
+          "description": "Mango nectar, sharp lime, and bubbly soda over ice with a citrusy snap.",
+          "tags": ["VG", "GF"],
+          "signature": false
+        },
+        {
+          "id": "chamoy-mango-cooler",
+          "name": "Chamoy Mango Cooler",
+          "price": 7.0,
+          "description": "Cold mango juice shaken with chamoy, lime, and a Tajín rim for sweet heat.",
+          "tags": ["VG", "GF", "spicy"],
+          "signature": false
+        },
+        {
+          "id": "classic-mangonada",
+          "name": "Classic Mangonada",
+          "price": 7.5,
+          "description": "Frozen mango swirled with chamoy, rimmed in Tajín, and finished with a tamarind straw.",
+          "tags": ["VG", "GF", "spicy"],
+          "signature": false
+        }
+      ]
+    },
+    {
+      "id": "street-snacks",
+      "name": "Street Snacks",
+      "blurb": "Color-packed cups with tang, crunch, and just the right kick.",
+      "items": [
+        {
+          "id": "chili-lime-fruit-cup",
+          "name": "Chili-Lime Fruit Cup",
+          "price": 6.0,
+          "description": "Mango, pineapple, and cucumber tossed with lime, chili, and a crackly Tajín finish.",
+          "tags": ["VG", "GF", "spicy"],
+          "signature": false
+        },
+        {
+          "id": "mango-tango-swirl",
+          "name": "Mango Tango Swirl",
+          "price": 8.0,
+          "description": "Layered mango, chili-lime chamoy, and vegan mochi make this cup pop in every photo.",
+          "tags": ["VG", "GF", "spicy"],
+          "signature": true
+        }
+      ]
+    },
+    {
+      "id": "bowls",
+      "name": "Bowls",
+      "blurb": "Fast, filling bowls where sticky-sweet mango meets savory comfort.",
+      "items": [
+        {
+          "id": "mango-bbq-chicken-bowl",
+          "name": "Mango BBQ Chicken Bowl",
+          "price": 13.0,
+          "description": "Grilled chicken, mango-tamari BBQ glaze, jasmine rice, cabbage slaw, and fresh mango.",
+          "tags": ["GF"],
+          "signature": false
+        },
+        {
+          "id": "mango-bbq-tofu-bowl",
+          "name": "Mango BBQ Tofu Bowl",
+          "price": 12.5,
+          "description": "Crisp tofu, mango-tamari BBQ glaze, jasmine rice, cabbage slaw, and scallions.",
+          "tags": ["VG", "GF"],
+          "signature": false
+        },
+        {
+          "id": "chili-mango-chicken-bowl",
+          "name": "Chili Mango Chicken Bowl",
+          "price": 14.0,
+          "description": "Tender chicken, sticky mango-chili glaze, jasmine rice, pickled onions, and crunchy herbs.",
+          "tags": ["GF", "spicy"],
+          "signature": false
+        }
+      ]
+    },
+    {
+      "id": "sweet-finish",
+      "name": "Sweet Finish",
+      "blurb": "Pastry-kitchen treats made for sharing, snapping, and one more bite.",
+      "items": [
+        {
+          "id": "mango-sticky-rice",
+          "name": "Mango Sticky Rice",
+          "price": 9.0,
+          "description": "Warm coconut sticky rice, ripe mango, and toasted sesame meet in a creamy-tangy spoonful.",
+          "tags": ["VG", "GF"],
+          "signature": false
+        },
+        {
+          "id": "mango-mochi-trio",
+          "name": "Mango Mochi Trio",
+          "price": 6.5,
+          "description": "Three pillowy rice cakes filled with mango puree and cool coconut cream.",
+          "tags": ["VG", "GF"],
+          "signature": false
+        },
+        {
+          "id": "mango-coconut-parfait",
+          "name": "Mango Coconut Parfait",
+          "price": 8.5,
+          "description": "Mango compote, coconut cream, toasted oats, and lime zest layered in a chilled cup.",
+          "tags": ["VG"],
+          "signature": false
+        }
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "name": "Campus Tango",
+      "includes": ["mango-agua-fresca", "chili-lime-fruit-cup", "mango-mochi-trio"],
+      "price": 15.0,
+      "savings": 2.5
+    },
+    {
+      "name": "Weekend Mango Run",
+      "includes": ["classic-mangonada", "mango-sticky-rice", "mango-bbq-chicken-bowl"],
+      "price": 27.5,
+      "savings": 2.0
+    }
+  ],
+  "footnote": "No items contain nuts; Mango Sticky Rice contains sesame. Shared kitchen — ask us about allergens."
+}

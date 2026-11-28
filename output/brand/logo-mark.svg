@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="mt-mark-title">
+  <title id="mt-mark-title">Mango Tango mark — a mango on a sunburst</title>
+  <defs>
+    <clipPath id="mt-mark-clip"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#mt-mark-clip)">
+  <rect width="512" height="512" fill="#D12A63"/>
+  <path d="M256 256L190.3 -158.8L321.7 -158.8ZM256 256L406.5 -136.1L520.3 -70.4ZM256 256L582.4 -8.3L648.1 105.5ZM256 256L670.8 190.3L670.8 321.7ZM256 256L648.1 406.5L582.4 520.3ZM256 256L520.3 582.4L406.5 648.1ZM256 256L321.7 670.8L190.3 670.8ZM256 256L105.5 648.1L-8.3 582.4ZM256 256L-70.4 520.3L-136.1 406.5ZM256 256L-158.8 321.7L-158.8 190.3ZM256 256L-136.1 105.5L-70.4 -8.3ZM256 256L-8.3 -70.4L105.5 -136.1Z" fill="#FFB000"/>
+  </g>
+  <circle cx="256" cy="256" r="176" fill="#FFF3DC" stroke="#3A1240" stroke-width="16"/>
+  <g transform="rotate(-18 256 266)">
+    <path d="M236 146C318 132 382 196 376 282C370 366 300 408 238 398C196 391 176 362 178 334C180 306 156 296 148 262C138 212 176 156 236 146Z" fill="#FFB000" stroke="#3A1240" stroke-width="16" stroke-linejoin="round"/>
+    <ellipse cx="318" cy="222" rx="30" ry="44" transform="rotate(-30 318 222)" fill="#D12A63"/>
+    <path d="M190 226C180 252 182 282 196 304" fill="none" stroke="#FFF3DC" stroke-width="18" stroke-linecap="round"/>
+    <path d="M240 148C252 106 300 80 340 84C332 128 290 154 240 148Z" fill="#3FB352" stroke="#3A1240" stroke-width="14" stroke-linejoin="round"/>
+  </g>
+</svg>

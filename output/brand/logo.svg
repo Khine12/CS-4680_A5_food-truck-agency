@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-labelledby="mt-logo-title">
+  <title id="mt-logo-title">Mango Tango</title>
+  <defs>
+    <clipPath id="mt-badge"><rect x="10" y="10" width="240" height="240" rx="56"/></clipPath>
+  </defs>
+  <g clip-path="url(#mt-badge)">
+    <rect x="10" y="10" width="240" height="240" fill="#D12A63"/>
+    <path d="M130 130L95.6 -87.3L164.4 -87.3ZM130 130L208.8 -75.4L268.5 -41.0ZM130 130L301.0 -8.5L335.4 51.2ZM130 130L347.3 95.6L347.3 164.4ZM130 130L335.4 208.8L301.0 268.5ZM130 130L268.5 301.0L208.8 335.4ZM130 130L164.4 347.3L95.6 347.3ZM130 130L51.2 335.4L-8.5 301.0ZM130 130L-41.0 268.5L-75.4 208.8ZM130 130L-87.3 164.4L-87.3 95.6ZM130 130L-75.4 51.2L-41.0 -8.5ZM130 130L-8.5 -41.0L51.2 -75.4Z" fill="#FFB000"/>
+  </g>
+  <rect x="10" y="10" width="240" height="240" rx="56" fill="none" stroke="#3A1240" stroke-width="8"/>
+  <circle cx="130" cy="130" r="84" fill="#FFF3DC" stroke="#3A1240" stroke-width="8"/>
+  <g transform="translate(130 130) scale(0.47) translate(-256 -266)">
+    <g transform="rotate(-18 256 266)">
+    <path d="M236 146C318 132 382 196 376 282C370 366 300 408 238 398C196 391 176 362 178 334C180 306 156 296 148 262C138 212 176 156 236 146Z" fill="#FFB000" stroke="#3A1240" stroke-width="16" stroke-linejoin="round"/>
+    <ellipse cx="318" cy="222" rx="30" ry="44" transform="rotate(-30 318 222)" fill="#D12A63"/>
+    <path d="M190 226C180 252 182 282 196 304" fill="none" stroke="#FFF3DC" stroke-width="18" stroke-linecap="round"/>
+    <path d="M240 148C252 106 300 80 340 84C332 128 290 154 240 148Z" fill="#3FB352" stroke="#3A1240" stroke-width="14" stroke-linejoin="round"/>
+  </g>
+  </g>
+  <g font-family="Shrikhand, 'Cooper Black', 'Arial Rounded MT Bold', Georgia, serif" font-size="104" font-weight="400" letter-spacing="1">
+    <text x="284" y="118" fill="#FFB000">Mango</text>
+    <text x="278" y="112" fill="#3A1240">Mango</text>
+    <text x="284" y="232" fill="#FFB000">Tango</text>
+    <text x="278" y="226" fill="#D12A63">Tango</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+{
+  "name": "Mango Tango",
+  "tagline": "Every bite does the tango.",
+  "concept": "A 1960s roadside fruit-stand postcard come to life: a blushing mango on a hand-painted sunburst, sign-painter lettering, and hot-pink fun.",
+  "colors": {
+    "primary":    { "hex": "#FFB000", "use": "Mango Gold. Main buttons/CTAs (always with text #3A1240), sunburst rays, highlights, the mango itself" },
+    "secondary":  { "hex": "#D12A63", "use": "Tango Pink. Secondary buttons (white text), 'Tango' in the wordmark, section bands, sale/signature badges, spicy tag" },
+    "accent":     { "hex": "#3FB352", "use": "Leaf Green. Small doses only: mango leaf, V/VG/GF dietary tags (with text #3A1240), 'open now' dots" },
+    "background": { "hex": "#FFF3DC", "use": "Postcard Cream. Page background, the default canvas" },
+    "surface":    { "hex": "#FFFDF7", "use": "Paper. Cards, menu panels, form fields sitting on the cream background" },
+    "text":       { "hex": "#3A1240", "use": "Plum Ink. All body text and headings, outlines in the logo, hard offset shadows, text on gold buttons" },
+    "text_muted": { "hex": "#6B4A6E", "use": "Faded Plum. Captions, item descriptions, timestamps, helper text (never for prices)" }
+  },
+  "fonts": {
+    "display": { "family": "Shrikhand", "weights": [400], "use": "Headings, wordmark, prices and big callouts. Single heavy weight; never set below 24px", "fallback": "'Cooper Black', 'Arial Rounded MT Bold', Georgia, serif" },
+    "body":    { "family": "DM Sans", "weights": [400, 600], "use": "Body text, menu descriptions, nav, buttons (600), forms", "fallback": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" }
+  },
+  "radius": { "sm": "8px", "lg": "24px", "pill": "999px" },
+  "shadow": "4px 4px 0 #3A1240",
+  "voice": {
+    "adjectives": ["sunny", "playful", "sweet-with-a-kick"],
+    "do": [
+      "Talk like a friend at the window: short, warm, second person ('you', 'your crew')",
+      "Use dance and sunshine wordplay lightly (one pun per block, max) and always state the practical facts: price, place, time"
+    ],
+    "dont": [
+      "No Mexican-restaurant clichés (sombreros, maracas, fake Spanish, 'fiesta' everything)",
+      "No luxury-dessert fluff ('artisanal', 'elevated', 'curated') or ALL-CAPS shouting"
+    ]
+  },
+  "sample_lines": [
+    "Two steps, one mango, zero regrets.",
+    "Sweet first. Chili-lime second. Smiling always.",
+    "Find us by the sunshine: Tue–Fri near Cal Poly Pomona."
+  ]
+}
