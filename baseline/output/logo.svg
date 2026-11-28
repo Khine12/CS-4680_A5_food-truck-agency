@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Mango Tango — Pomona, CA">
+  <title>Mango Tango</title>
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#FF9A2E"/>
+      <stop offset="100%" stop-color="#C84800"/>
+    </radialGradient>
+    <radialGradient id="mangoBody" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFE135"/>
+      <stop offset="50%" stop-color="#FFB300"/>
+      <stop offset="100%" stop-color="#FF8C00"/>
+    </radialGradient>
+    <radialGradient id="mangoBlush" cx="68%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#FF6B35" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FF6B35" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Top arc for "MANGO TANGO" text — upper semicircle, left to right via top -->
+    <path id="topArc" d="M 24,160 A 136,136 0 0,1 296,160"/>
+    <!-- Bottom arc for "POMONA, CA" text — lower arc, left to right via bottom -->
+    <path id="botArc" d="M 48,196 A 118,118 0 0,0 272,196"/>
+  </defs>
+
+  <!-- Drop shadow layer (subtle) -->
+  <circle cx="160" cy="164" r="149" fill="rgba(44,26,14,0.18)"/>
+
+  <!-- Main background circle -->
+  <circle cx="160" cy="160" r="150" fill="url(#bgGrad)"/>
+
+  <!-- Decorative double ring -->
+  <circle cx="160" cy="160" r="142" fill="none" stroke="#FFD000" stroke-width="2.5"/>
+  <circle cx="160" cy="160" r="136" fill="none" stroke="#FFD000" stroke-width="1"/>
+
+  <!-- ===== MANGO FRUIT ===== -->
+  <!-- Main body: organic oval, slightly narrower at top -->
+  <path d="M 160 118
+           C 196 118 215 143 215 172
+           C 215 202 193 234 160 241
+           C 127 234 105 202 105 172
+           C 105 143 124 118 160 118 Z"
+        fill="url(#mangoBody)"/>
+
+  <!-- Orange blush / sun-kissed side -->
+  <path d="M 160 118
+           C 196 118 215 143 215 172
+           C 215 202 193 234 160 241
+           C 127 234 105 202 105 172
+           C 105 143 124 118 160 118 Z"
+        fill="url(#mangoBlush)"/>
+
+  <!-- Specular highlight (top-left) -->
+  <ellipse cx="143" cy="148" rx="16" ry="22"
+           fill="rgba(255,255,255,0.22)"
+           transform="rotate(-22 143 148)"/>
+
+  <!-- Stem -->
+  <line x1="160" y1="118" x2="157" y2="99"
+        stroke="#5D4037" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Left leaf -->
+  <path d="M 157 100 C 149 86 134 79 122 72 C 136 80 149 92 157 100 Z"
+        fill="#2D9B4A"/>
+  <line x1="140" y1="84" x2="157" y2="100"
+        stroke="#1B5E20" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Right leaf -->
+  <path d="M 157 100 C 163 84 176 76 186 70 C 174 80 164 92 157 100 Z"
+        fill="#43A047"/>
+  <line x1="172" y1="83" x2="157" y2="100"
+        stroke="#2E7D32" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- ===== ARC TEXT ===== -->
+  <!-- MANGO TANGO — top arc -->
+  <text font-family="'Arial Black', 'Impact', 'Helvetica Neue', sans-serif"
+        font-size="29" fill="#FFF8EE" font-weight="900" letter-spacing="4.5">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">MANGO TANGO</textPath>
+  </text>
+
+  <!-- POMONA, CA · EST. 2025 — bottom arc -->
+  <text font-family="'Arial', 'Helvetica', sans-serif"
+        font-size="12.5" fill="#FFD000" font-weight="700" letter-spacing="2">
+    <textPath href="#botArc" startOffset="50%" text-anchor="middle">POMONA, CA · EST. 2025</textPath>
+  </text>
+
+  <!-- Side star decorations -->
+  <text x="30" y="168" font-size="14" fill="#FFD000" text-anchor="middle" dominant-baseline="middle">★</text>
+  <text x="290" y="168" font-size="14" fill="#FFD000" text-anchor="middle" dominant-baseline="middle">★</text>
+</svg>
