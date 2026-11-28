@@ -26,12 +26,12 @@ easy to see — which makes it a good test of whether a coordinated team beats o
 |---|---|---|---|---|
 | 0 | **Account Manager** (coordinator — the only one I talk to) | Claude Code | [`roles/account-manager.md`](roles/account-manager.md) | `tasks/*.md`, `status.md`, `output/launch-summary.md` |
 | 1 | Market Researcher | Codex | [`roles/market-researcher.md`](roles/market-researcher.md) | `output/research.md` |
-| 2 | Brand Designer | Claude Code | [`roles/brand-designer.md`](roles/brand-designer.md) | `output/brand/brand.json`, `logo.svg`, `brand-guide.md` |
+| 2 | Brand Designer | Claude Code | [`roles/brand-designer.md`](roles/brand-designer.md) | `output/brand/brand.json`, `logo.svg`, `logo-mark.svg`, `brand-guide.md` |
 | 3 | Menu Writer | Codex | [`roles/menu-writer.md`](roles/menu-writer.md) | `output/menu.json`, `menu.md` |
 | 4 | Web Developer | Codex | [`roles/web-developer.md`](roles/web-developer.md) | `output/site/index.html` + screenshots |
 | 5 | **Creative Director / Critic** (reviewer) | Claude Code | [`roles/critic.md`](roles/critic.md) | `output/reviews/round-N.md` |
 
-Every instruction file has the same sections: **job, inputs, outputs, quality bar, process, rules, done signal.**
+Every instruction file has the same core sections: **job, inputs, outputs, quality bar**, plus process and rules.
 
 ## 3. Workflow
 

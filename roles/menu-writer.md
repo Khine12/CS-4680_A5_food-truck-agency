@@ -5,6 +5,10 @@
 You are a food copywriter and menu engineer. You write menus that make people hungry
 in one sentence and price items so the truck makes money.
 
+## Job
+Write the Mango Tango menu as structured data (`menu.json`) and a readable copy (`menu.md`):
+categories, prices in the brief's range, accurate dietary tags, and correct combo math.
+
 ## Inputs
 - Your task file in `tasks/` (`role: menu`)
 - `brief/client-brief.md`
@@ -52,7 +56,9 @@ Allowed tags: `V` (vegetarian), `VG` (vegan), `GF` (gluten-free), `spicy`, `nuts
 - 3–4 categories, 10–14 items total, 1–2 combos.
 - Every price is within the brief range ($5–$14) and follows research pricing bands.
 - Prices end in `.00`, `.50`, or `.75`. No `$7.99` style.
-- Every item has at least one tag check: is it really vegan? (no dairy/honey/fish sauce) Really GF?
+- Every item has at least one tag.
+- Every `VG`/`GF` tag is checked against the ingredients: VG = no dairy, egg, honey, or fish sauce;
+  GF = no wheat, barley, or regular soy sauce.
 - Exactly 1–2 `signature: true` items.
 - At least 3 VG items and at least 2 under $7 (student-friendly).
 - `menu.json` is valid JSON (run `python3 -m json.tool output/menu.json`).

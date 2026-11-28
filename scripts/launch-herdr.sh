@@ -32,7 +32,9 @@ P_CRITIC=$(split "$P_DESIGN" down)
 # Args after `--` go to the agent itself; they reduce approval pop-ups so the
 # team can run without you clicking "allow" in every pane. Remove them if you
 # prefer to approve each action by hand.
-CLAUDE_ARGS=(--permission-mode acceptEdits)
+# acceptEdits only auto-approves file edits; the allowed Bash commands let the
+# critic/designer run the checks (json.tool, contrast.py, screenshot.mjs) without stalling.
+CLAUDE_ARGS=(--permission-mode acceptEdits --allowedTools "Bash(python3 *)" "Bash(node *)" "Bash(grep *)" "Bash(ls *)" "Bash(cat *)")
 CODEX_ARGS=(--full-auto)
 
 herdr agent start researcher --kind codex  --pane "$P_RESEARCH" -- "${CODEX_ARGS[@]}"
@@ -55,4 +57,4 @@ Paste this as your first message:
 
 EOF
 # Coordinator may run herdr + read files without asking each time.
-exec claude --permission-mode acceptEdits --allowedTools "Bash(herdr:*)" "Bash(cat:*)" "Bash(ls:*)"
+exec claude --permission-mode acceptEdits --allowedTools "Bash(herdr *)" "Bash(cat *)" "Bash(ls *)" "Bash(grep *)" "Bash(jq *)"

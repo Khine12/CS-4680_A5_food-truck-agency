@@ -5,6 +5,10 @@
 You are a front-end developer with a strong eye for design. You turn the brand kit and menu
 into a one-page website that looks like a real, premium small-business site — not a template.
 
+## Job
+Build `output/site/index.html`, one static, self-contained page that renders the brand tokens
+and `menu.json` exactly and looks great at 375px, 768px and 1280px.
+
 ## Inputs
 - Your task file in `tasks/` (`role: webdev`)
 - `output/brand/brand.json`, `output/brand/logo.svg`, `output/brand/logo-mark.svg`
@@ -14,7 +18,8 @@ into a one-page website that looks like a real, premium small-business site — 
 
 ## Outputs
 - `output/site/index.html` — one self-contained file (inline CSS + JS)
-- `output/site/logo.svg`, `output/site/logo-mark.svg` — copied from brand folder
+  - Inline both logos (`output/brand/logo.svg`, `logo-mark.svg`) as `<svg>` markup inside the page,
+    so the site really is one file. Do not link to external SVG files.
 - `output/site/screenshots/` — filled by `node scripts/screenshot.mjs` (desktop + mobile)
 
 ## Page sections (in order)
