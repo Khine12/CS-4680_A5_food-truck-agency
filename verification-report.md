@@ -4,6 +4,14 @@ Reviewed: 2026-11-26 · Machine: Windows 11, Git Bash (MINGW64) + PowerShell · 
 
 Phases run: **1 (static) ✅ done · 2 (tools) ❌ failed · 3 (live Herdr smoke test) ⏭ skipped**, because Phase 2 failed and Herdr/Codex are not installed.
 
+> **Update 2026-11-28: Phase 2 re-run in WSL Ubuntu 26.04**
+> - Installed: herdr 0.9.5, Claude Code 2.1.332, codex-cli 0.172.0, Node v22.22.1, jq 1.8.1, Python 3, and Chromium system libs.
+> - Every herdr command and the `.result.pane.pane_id` field in `launch-herdr.sh` and `account-manager.md` match `herdr --skill` ✅
+> - `claude --permission-mode acceptEdits` and `--allowedTools` are valid ✅
+> - **New high bug, fixed:** codex 0.172 rejects `--full-auto` ("unexpected argument"). It is replaced with `--sandbox workspace-write --ask-for-approval never`.
+> - Fixes H1, H3, M1–M3, L1–L6 are applied (commit `709b7de`). The launch script is now executable, and `.gitattributes` forces LF line endings.
+> - Still open: Playwright browser download and the 375px overflow test (need the Linux user account), and the Phase 3 smoke test (needs Codex login + a Herdr pane).
+
 ---
 
 ## 1. Requirement table

@@ -35,7 +35,9 @@ P_CRITIC=$(split "$P_DESIGN" down)
 # acceptEdits only auto-approves file edits; the allowed Bash commands let the
 # critic/designer run the checks (json.tool, contrast.py, screenshot.mjs) without stalling.
 CLAUDE_ARGS=(--permission-mode acceptEdits --allowedTools "Bash(python3 *)" "Bash(node *)" "Bash(grep *)" "Bash(ls *)" "Bash(cat *)")
-CODEX_ARGS=(--full-auto)
+# Codex 0.172+ removed --full-auto. Sandbox writes to the project; never stop for approval
+# (a failed command goes back to the agent instead of a pop-up).
+CODEX_ARGS=(--sandbox workspace-write --ask-for-approval never)
 
 herdr agent start researcher --kind codex  --pane "$P_RESEARCH" -- "${CODEX_ARGS[@]}"
 herdr agent start designer   --kind claude --pane "$P_DESIGN"   -- "${CLAUDE_ARGS[@]}"
