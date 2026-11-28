@@ -4,6 +4,25 @@ Reviewed: 2026-11-26 · Machine: Windows 11, Git Bash (MINGW64) + PowerShell · 
 
 Phases run: **1 (static) ✅ done · 2 (tools) ❌ failed · 3 (live Herdr smoke test) ⏭ skipped**, because Phase 2 failed and Herdr/Codex are not installed.
 
+> **Final status, 2026-11-28, after Phase 3 + the full run + the baseline**
+>
+> | Req | Status | Evidence |
+> |---|---|---|
+> | R1 | PASS | Every `roles/*.md` has Job, Inputs, Outputs, Quality bar |
+> | R2 | PASS | Boss talked only to the Account Manager (top-left pane) |
+> | R3 | PASS | 6 agents in their own panes in one Herdr workspace, started by `scripts/launch-herdr.sh` |
+> | R4 | PASS | Claude Code 2.1.332 (AM, designer, critic) + Codex 0.172 (researcher, menu, webdev) |
+> | R5 | PASS | `tasks/01-research.md` … `05-review.md`, one per role |
+> | R6 | PASS | All 9 task files `status: done`; deliverables in `output/` |
+> | R7 | PASS | Dispatch via `herdr agent prompt`; handoff only through files (`status.md` log) |
+> | R8 | PASS | `roles/critic.md`, `output/reviews/round-1.md`, `round-2.md` |
+> | R9 | PASS | Round 1 NEEDS_REVISION, 9 issues → `*-r1.md` revision tasks → round 2 verified all 9 fixed |
+> | R10 | PASS | `baseline/output/*`, `baseline/run-stats.md` |
+> | R11 | PASS | `comparison.md` scorecard, objective checks, better/worse, conclusion |
+> | R12 | NOT YET | The repo is pushed; the demo video still has to be recorded, edited, linked in the README, and submitted |
+>
+> The Phase 3 smoke test passed (Codex agent wrote `tasks/99-smoke.md` = `status: done`, then it was cleaned up). It found one issue: a Codex hook-review dialog that Herdr reports as idle, which silently ate the first prompt. That is fixed by trusting the hook once, and `launch-herdr.sh` now detects that dialog.
+
 > **Update 2026-11-28: Phase 2 re-run in WSL Ubuntu 26.04**
 > - Installed: herdr 0.9.5, Claude Code 2.1.332, codex-cli 0.172.0, Node v22.22.1, jq 1.8.1, Python 3, and Chromium system libs.
 > - Every herdr command and the `.result.pane.pane_id` field in `launch-herdr.sh` and `account-manager.md` match `herdr --skill` ✅

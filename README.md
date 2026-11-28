@@ -7,10 +7,11 @@ I'm the boss. A team of six AI agents — running side by side in **Herdr** with
 market research → brand kit → menu → a polished one-page website, with a strict creative director
 sending work back until it's good.
 
-<!-- Replace with your own screenshots after the run -->
-| Team result (desktop) | Team result (mobile) |
+🎬 **Demo video:** _link coming soon_ · 📊 **Results:** [comparison.md](comparison.md)
+
+| Team result (laptop) | Team result (phone) |
 |---|---|
-| ![desktop](output/site/screenshots/desktop.png) | ![mobile](output/site/screenshots/mobile.png) |
+| ![laptop](docs/compare/team-laptop-top.png) | ![phone](docs/compare/team-phone-top.png) |
 
 ---
 
@@ -80,9 +81,11 @@ Every instruction file has the same core sections: **job, inputs, outputs, quali
 ## 5. Run it
 
 **Requirements:** [Herdr](https://herdr.dev), Claude Code, Codex CLI, Node 18+, Python 3, `jq`.
+On Windows, run everything inside WSL Ubuntu (`wsl --install -d Ubuntu`). The first time you start Codex,
+trust Herdr's status hook once, or Codex's hook-review dialog swallows the first prompt.
 
 ```bash
-git clone <this repo> && cd food-truck-agency
+git clone https://github.com/Khine12/CS-4680_A5_food-truck-agency.git food-truck-agency && cd food-truck-agency
 npm install                     # installs Playwright for screenshots
 npx playwright install chromium
 herdr                           # start herdr, then open a workspace (ctrl+b, shift+n)
@@ -104,7 +107,25 @@ of the handoff and the review loop.
 
 ## 6. Results
 
-See [`comparison.md`](comparison.md). _Summary goes here after the run._
+| | Single prompt | Agency team |
+|---|---|---|
+| Score (critic rubric, /30) | 19 | **27** |
+| Prices within $5–$14 | ❌ $2 and $4 items | ✅ all 12 items |
+| Text contrast ≥ 4.5:1 | ❌ 2.61:1 white on orange | ✅ |
+| Issues caught before delivery | 0 (no review) | 9 found in round 1 → 9 fixed |
+| Time · tokens processed | ~13 min · ~0.5M | ~25 min · ~6.1M |
+
+**What happened in the run** (evidence in [`tasks/`](tasks/), [`status.md`](status.md), [`output/reviews/`](output/reviews/)):
+1. The Account Manager wrote 5 task files and dispatched them with `herdr agent prompt`. Brand and menu ran in parallel.
+2. **Round 1:** the critic ran the checks and returned `NEEDS_REVISION` with 9 issues, including invisible
+   white-on-white text, 190px of sideways scroll on phones, and failed contrast.
+3. The Account Manager created revision tasks (`*-r1.md`), and the designer, menu writer, and web developer fixed all 9.
+4. **Round 2:** all 9 were verified as fixed. One new medium issue (catering form cramped at 768px tablet width)
+   was left open at the 2-round cap, and that is reported honestly in [`output/launch-summary.md`](output/launch-summary.md).
+
+**Takeaway:** the single prompt was faster and cheaper but shipped unchecked errors. The team cost about 2× the time and
+about 11× the tokens, but its critic caught and fixed real problems, and its JSON handoffs kept brand, menu, and site consistent.
+Full scorecard, screenshots, and the honest "worse" list are in [`comparison.md`](comparison.md).
 
 ## Repo map
 
