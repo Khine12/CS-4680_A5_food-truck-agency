@@ -140,4 +140,3 @@ scripts/      herdr launcher, screenshot + contrast checkers
 status.md     live status board
 comparison.md team vs. single-prompt scorecard
 ```
-# CS-4680_A5_food-truck-agency
