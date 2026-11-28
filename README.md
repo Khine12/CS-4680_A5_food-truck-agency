@@ -7,7 +7,11 @@ I'm the boss. A team of six AI agents — running side by side in **Herdr** with
 market research → brand kit → menu → a polished one-page website, with a strict creative director
 sending work back until it's good.
 
+🌐 **Live website (agency team):** <https://khine12.github.io/CS-4680_A5_food-truck-agency/output/site/>  
+🧪 **Live website (single-prompt baseline):** <https://khine12.github.io/CS-4680_A5_food-truck-agency/baseline/output/>  
 🎬 **Demo video:** _link coming soon_ · 📊 **Results:** [comparison.md](comparison.md)
+
+_Mango Tango and Rosa are fictional, made for a class project. The catering form does not send anything._
 
 | Team result (laptop) | Team result (phone) |
 |---|---|
